@@ -1,5 +1,68 @@
-Yahan aapke **Udemy + In-Person Classroom Course** ke liye complete **PPT Content Blueprint (Hinglish, Beginner-Friendly)** taiyaar hai. Ismein har module aur slide ke liye **Definitions / Vocabulary, Real-World Analogies, Step-by-Step Rules, Examples, aur Visual Diagram Layouts** diye gaye hain, taaki aap ise review karke finalize kar sakein aur phir hum actual `.pptx` aur videos bana sakein.
+## Bonus
+# BONUS SLIDE: Live Chart Reading — "Jab Chart Open Karein, Toh Abhi Kya Karein?"
 
+*(Suggestion: Ise **Module 1 ke end (Slide 6B)** mein ya **Module 5 ke baad (Slide 24B)** rakh sakte hain — taaki beginners chart kholte hi apna current status aur eligibility turant pehchaan sakein.)*
+
+### **Key Vocabulary**
+* **Setup Stage:** Price abhi trend, pullback, rejection, ya breakout ke kis hisse mein hai [cite: 20, 23].
+* **Eligible for Entry (`TRADE VALIDATED`):** Jab saari mandatory conditions (Trend + Completed Candle + Trigger + Risk) pass ho jayein [cite: 23, 24, 27].
+* **In-Progress / Projection:** Jab candle ya rejection abhi ban rahi hai, par **close nahi hui hai** [cite: 5, 20].
+* **Missed / Extended Move:** Jab pullback aur confirmation pehle hi ho chuka ho aur price entry zone se door nikal gaya ho [cite: 10, 25, 29].
+
+---
+
+### **On-Slide Content (Hinglish)**
+
+#### **Step 1: Broker Terminal par Chart Open Karte Hi 3-Second Check**
+1. **Trend Timeframe kholein** (Scalping = 3m, Intraday = 15m, Equity = Daily) [cite: 5]: Kya `EMA 9 > 21 > 45` (Bullish) ya `9 < 21 < 45` (Bearish) hai? *(Intraday mein VWAP side bhi check karein)* [cite: 6, 11].
+2. **Entry Timeframe kholein** (1m / 3m / 4H) [cite: 5]: Dekhein ki abhi price **neeche diye gaye 6 Stages** mein se kis stage mein hai!
+
+---
+
+#### **Step 2: All 6 Possible Live Trade Stages (Status, Eligibility & Action)**
+
+| Stage # | Chart par Abhi Kya Dikha? (Current Status) | System Decision | Kya Entry Eligible Hai? | Beginner ko Abhi Kya Karna Chahiye? |
+| :--- | :--- | :---: | :---: | :--- |
+| **Stage 1** | **EMAs Flat / Uljhe hue** ya Higher-TF trend opposite hai | `AVOID` | ❌ **NO** | Chart band karein ya doosra stock dekhein [cite: 6, 25]. Force trade bilkul nahi [cite: 30]. |
+| **Stage 2** | **Trend Clear hai, par Price EMA 9/21 se bahut door hai** (No Pullback yet) | `MONITOR` / `WAIT` | ❌ **NO** | Setup watchlist mein rakhein; price ke EMA 9/21 zone mein wapas aane ka intezaar karein [cite: 7, 8]. |
+| **Stage 3** | **Pullback Chal Raha Hai** (Price EMA 9/21 ya support par aa raha hai) | `WAIT` | ❌ **NO** | Abhi enter mat karo! Sirf pullback par buy nahi karte — **rejection** develop hone do [cite: 2, 24]. |
+| **Stage 4** | **Rejection in Projection** (Wick/reversal dikh raha hai, par **candle abhi close nahi hui**) | `WAIT` | ❌ **NO** | Sabse bada FOMO trap! **Completed candle close** hone ka wait karein, warna candle palat sakti hai [cite: 5, 24]. |
+| **Stage 5** | **Sweet Spot:** Completed Rejection Candle close + **High/Low Break** + SL & Risk Pass | `TRADE VALIDATED` | ✅ **YES (ELIGIBLE!)** | **Yahi asli entry stage hai!** Stop-Loss, Quantity aur R:R check karke broker terminal mein **Manual Order** daalein [cite: 8, 28]. |
+| **Stage 6** | **Pullback + Rejection Pehle Hi Ho Gaya Tha** (Price breakout karke aage nikal chuka hai) | `AVOID` / `REVISE ENTRY` | ❌ **NO (Missed!)** | **Bhaagti train mat pakdo!** Late entry par SL bada aur R:R kharab ho jaata hai [cite: 10, 25]. Agle pullback ya naye setup ka wait karein [cite: 25]. |
+
+---
+
+### **Real-World Analogy: Railway Station & Train Boarding**
+* **Stage 1 (`AVOID`):** Aap galat platform par khade hain (Trend opposite/Sideways) — yahan train nahi aayegi [cite: 6, 25].
+* **Stage 2 (`MONITOR`):** Train abhi pichhle station par hai — platform par khade rehkar intezaar karein [cite: 7].
+* **Stage 3 & 4 (`WAIT` — Pullback / Rejection in Projection):** Train platform par aa rahi hai, par **abhi ruki nahi hai** — chalti train mein chadhna khatarnak hai (candle close hone dein) [cite: 5, 24].
+* **Stage 5 (`TRADE VALIDATED`):** Train ruk gayi aur gate khul gaya (Completed Rejection + High/Low Break) — **ab surakshit chadh sakte hain!** [cite: 8, 28]
+* **Stage 6 (`AVOID` — Missed Move):** Train platform chhod kar speed pakad chuki hai (Extended Move) — piche bhaag kar mat chadhna, agli train (agla pullback) ka wait karein [cite: 25, 29].
+
+---
+
+### **Live Classroom Example (15m / 3m Intraday CE)**
+* Aapne 11:45 AM par chart khola: 15m par `EMA 9 > 21 > 45` aur price VWAP ke upar hai [cite: 11].
+* **Case A:** 3m par green hammer ban rahi hai par **1 minute bacha hai close hone mein** → *Stage 4 (`WAIT` — Rejection in Projection)* [cite: 5, 24].
+* **Case B:** 3m hammer **close** ho gayi (High = ₹25,150) aur agla price ₹25,151 cross kar raha hai + SL/Liquidity pass hai → *Stage 5 (`TRADE VALIDATED` — Eligible!)* [cite: 11].
+* **Case C:** Price pehle hi ₹25,210 par pahunch chuka hai aur ₹25,150 se kaafi upar hai → *Stage 6 (`AVOID` — Late/Extended Entry)* [cite: 25, 29].
+
+---
+
+### **Visual Diagram Layout (Slide Design)**
+* **6-Stage Price Wave Roadmap:** Ek smooth upward trend wave (EMA 9, 21, 45 lines ke saath) par **6 numbered circular markers**:
+  * **1 (Red):** Flat/Tangled EMAs (`AVOID`) [cite: 6]
+  * **2 (Grey/Blue):** Far above EMAs (`MONITOR`) [cite: 7]
+  * **3 (Yellow):** Pulling back into EMA 21 (`WAIT`) [cite: 24]
+  * **4 (Orange):** Dotted/pulsing unclosed candle (`WAIT - Candle Open`) [cite: 5, 24]
+  * **5 (Bright Green Box):** Solid closed rejection candle + Breakout arrow (`TRADE VALIDATED - ENTRY ZONE`) [cite: 8, 24]
+  * **6 (Red Stop Sign):** High extended candle (`MISSED - DO NOT CHASE`) [cite: 25, 29]
+
+---
+
+### Finalize Karne ke Liye 2 Chhote Sawaal:
+1. Is **Bonus Slide** ko hum **Module 1 ke end (Slide 7)** par rakhein (taaki chart reading shuru mein hi clear ho jaye) ya **Module 5 ke end** par?
+2. Kya ab **poori 29-Slide Course Outline** final hai, aur main iska **editable PowerPoint (`.pptx`)** file banana shuru karu?
 ---
 
 ### Course Title & Structure
